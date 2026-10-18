@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "169c99f7858f7ac59a4bf5b0",
+  "owner": "qcmxgvja",
+  "repo": "page-04094d75670c344499e7a683",
+  "title": "瞬间加密网络",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "04094d75670c344499e7a683",
+      "a": "瞬间加密网络",
+      "b": "",
+      "entity": "瞬间加密网络",
+      "brand": "瞬间加密网络",
+      "separator": "",
+      "path": "index.html",
+      "hash": "7697bd838a0b513fc7ab5dde2bd3b6178e850caf8728e895c1f2383683c8aa22",
+      "content": {
+        "keyword1": "瞬间加密网络",
+        "keyword2": "",
+        "primary_entity": "瞬间加密网络",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "瞬间加密网络提供严谨的数据传输通道与多层加密架构方案。查看实时链路状态、套餐配置与常见配置说明。",
+          "AI_DESCRIPTION": "瞬间加密网络提供严谨的数据传输通道与多层加密架构方案。查看实时链路状态、套餐配置与常见配置说明。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n*, *::before, *::after {box-sizing: border-box;margin: 0;padding: 0}\nbody {font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;background-color: #0d0d0d;color: #e0e0e0;line-height: 1.6;letter-spacing: -0.01em}\na {color: inherit;text-decoration: none}\nul {list-style: none}\n\n.page-container {max-width: 1200px;margin: 0 auto;padding: 40px 20px}\n\n/* 仪表盘式数据块拼贴 Hero */\n.hero-dashboard {display: grid;grid-template-columns: repeat(12, 1fr);gap: 16px;margin-bottom: 60px}\n.hero-main-block {grid-column: span 7;background: #141414;border: 1px solid #262626;padding: 40px;display: flex;flex-direction: column;justify-content: space-between}\n@media (max-width: 768px) {\n  .hero-main-block {grid-column: span 12}\n}\n.hero-main-block h1 {font-size: 2.5rem;font-weight: 700;color: #fff;margin-bottom: 16px;letter-spacing: -0.03em}\n.hero-main-block p {color: #999;font-size: 1.05rem;margin-bottom: 30px}\n.hero-cta-group {display: flex;gap: 16px}\n.btn-primary {background: #fff;color: #000;padding: 12px 28px;font-weight: 600;font-size: 0.95rem;border-radius: 0;transition: background 0.2s}\n.btn-primary:hover {background: #d4d4d4}\n.btn-outline {border: 1px solid #404040;color: #fff;padding: 12px 28px;font-weight: 600;font-size: 0.95rem;background: transparent}\n.btn-outline:hover {border-color: #fff}\n\n.hero-stats-grid {grid-column: span 5;display: grid;grid-template-columns: repeat(2, 1fr);gap: 16px}\n@media (max-width: 768px) {\n  .hero-stats-grid {grid-column: span 12}\n}\n.stat-card {background: #141414;border: 1px solid #262626;padding: 24px;display: flex;flex-direction: column;justify-content: center}\n.stat-card .label {font-size: 0.8rem;color: #737373;text-transform: uppercase;margin-bottom: 8px}\n.stat-card .value {font-size: 1.8rem;font-weight: 700;color: #fff}\n.stat-card .value span {color: #10b981;font-size: 1rem;margin-left: 4px}\n\n/* 通用区块样式 */\nsection {margin-bottom: 80px}\n.section-header {margin-bottom: 32px;border-left: 3px solid #10b981;padding-left: 12px}\n.section-header h2 {font-size: 1.5rem;color: #fff;font-weight: 600}\n.section-header p {color: #888;font-size: 0.9rem;margin-top: 4px}\n\n/* 虚线框票据风格卡片 */\n.ticket-grid {display: grid;grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));gap: 20px}\n.ticket-card {border: 1px dashed #333;background: #111;padding: 28px;position: relative}\n.ticket-card h3 {font-size: 1.1rem;color: #fff;margin-bottom: 12px;font-weight: 600}\n.ticket-card p {color: #888;font-size: 0.9rem}\n\n/* 两栏对照配推荐标记的套餐展示 */\n.plans-layout {display: grid;grid-template-columns: repeat(3, 1fr);gap: 20px}\n@media (max-width: 900px) {\n  .plans-layout {grid-template-columns: 1fr}\n}\n.plan-ticket {border: 1px dashed #333;background: #111;padding: 32px;display: flex;flex-direction: column;justify-content: space-between;position: relative}\n.plan-ticket.featured {border-color: #10b981;background: #141a18}\n.badge {position: absolute;top: -12px;right: 24px;background: #10b981;color: #000;font-size: 0.75rem;font-weight: 700;padding: 2px 10px;text-transform: uppercase}\n.plan-name {font-size: 1.2rem;font-weight: 600;color: #fff;margin-bottom: 8px}\n.plan-price {font-size: 1.8rem;font-weight: 700;color: #fff;margin-bottom: 4px}\n.plan-annual {font-size: 0.85rem;color: #10b981;margin-bottom: 24px}\n.plan-features {margin-bottom: 30px;border-top: 1px solid #222;padding-top: 20px}\n.plan-features li {font-size: 0.9rem;color: #aaa;margin-bottom: 12px;display: flex;align-items: center}\n.plan-features li::before {content: \"—\";color: #10b981;margin-right: 8px}\n.plan-action {width: 100%;padding: 12px;background: #222;color: #fff;border: none;font-weight: 600;cursor: pointer;text-align: center;display: block}\n.plan-ticket.featured .plan-action {background: #10b981;color: #000}\n\n/* 对话气泡式 FAQ */\n.faq-container {display: flex;flex-direction: column;gap: 20px;max-width: 800px}\n.chat-bubble {display: flex;flex-direction: column;gap: 8px}\n.chat-bubble.q {align-items: flex-start}\n.chat-bubble.a {align-items: flex-end}\n.bubble-content {max-width: 85%;padding: 16px 20px;font-size: 0.95rem}\n.chat-bubble.q .bubble-content {background: #1a1a1a;border: 1px dashed #333;color: #fff}\n.chat-bubble.a .bubble-content {background: #1f2923;border: 1px solid #10b981;color: #d1fae5}\n.bubble-label {font-size: 0.75rem;color: #666;padding: 0 4px}\n\n/* 底部简单说明 */\nfooter {border-top: 1px solid #222;padding-top: 40px;margin-top: 60px;text-align: center;color: #666;font-size: 0.85rem}\nfooter p {margin-bottom: 8px}\n.footer-links {display: flex;justify-content: center;gap: 20px;margin-bottom: 20px}\n.footer-links a {color: #888}\n.footer-links a:hover {color: #fff}\n</style><div class=\"page-container\">\n\n  \n  <header class=\"hero-dashboard\">\n    <div class=\"hero-main-block\">\n      <div>\n        <h1>瞬间加密网络</h1>\n        <p>提供多层混淆与高强度加密协议的传输架构方案。专注于高带宽吞吐、低延迟链路切换及稳定的全天候节点响应。</p>\n      </div>\n      <div class=\"hero-cta-group\">\n        <a href=\"#plans\" class=\"btn-primary\">查阅方案</a>\n        <a href=\"#faq\" class=\"btn-outline\">常见问题</a>\n      </div>\n    </div>\n    <div class=\"hero-stats-grid\">\n      <div class=\"stat-card\">\n        <span class=\"label\">节点运行状态</span>\n        <span class=\"value\">99.9%<span>在线</span></span>\n      </div>\n      <div class=\"stat-card\">\n        <span class=\"label\">平均延迟响应</span>\n        <span class=\"value\">38ms</span>\n      </div>\n      <div class=\"stat-card\">\n        <span class=\"label\">加密强度</span>\n        <span class=\"value\">AES-256</span>\n      </div>\n      <div class=\"stat-card\">\n        <span class=\"label\">协议架构</span>\n        <span class=\"value\">定制混淆</span>\n      </div>\n    </div>\n  </header>\n\n  <main>\n    \n    <section id=\"specs\">\n      <div class=\"section-header\">\n        <h2>架构特性与传输说明</h2>\n        <p>了解本服务底层传输与多层混淆机制的核心原则</p>\n      </div>\n      <div class=\"ticket-grid\">\n        <div class=\"ticket-card\">\n          <h3>01 / 传输加密</h3>\n          <p>所有数据包均经过高强度对称加密算法封装，防止第三方深度包检测（DPI）与流量特征识别，保障通信隐私。</p>\n        </div>\n        <div class=\"ticket-card\">\n          <h3>02 / 专线优化</h3>\n          <p>核心节点采用专线骨干网络，绕过拥堵的公开路由，大幅降低跨区域传输过程中的丢包率与抖动。</p>\n        </div>\n        <div class=\"ticket-card\">\n          <h3>03 / 动态路由</h3>\n          <p>智能监测系统实时探测各链路健康状况，当某条线路出现波动时自动切换至最优备用路由，无需人工干预。</p>\n        </div>\n      </div>\n    </section>\n\n    \n    <section id=\"plans\">\n      <div class=\"section-header\">\n        <h2>服务方案与配置</h2>\n        <p>根据您的带宽需求与设备数量选择对应的网络配置</p>\n      </div>\n      <div class=\"plans-layout\">\n        \n        <div class=\"plan-ticket\">\n          <div>\n            <div class=\"plan-name\">基础版</div>\n            <div class=\"plan-price\">¥15/月</div>\n            <div class=\"plan-annual\">按年付仅需 ¥150/年</div>\n            <ul class=\"plan-features\">\n              <li>每月 100GB 极速流量</li>\n              <li>支持 3 台设备同时在线</li>\n              <li>解锁基础流媒体</li>\n              <li>普通线路节点池</li>\n            </ul>\n          </div>\n          <a href=\"#\" class=\"plan-action\">选择基础版</a>\n        </div>\n\n        \n        <div class=\"plan-ticket featured\">\n          <div class=\"badge\">推荐</div>\n          <div>\n            <div class=\"plan-name\">旗舰版</div>\n            <div class=\"plan-price\">¥35/月</div>\n            <div class=\"plan-annual\">按年付仅需 ¥350/年</div>\n            <ul class=\"plan-features\">\n              <li>每月 300GB 极速流量</li>\n              <li>支持 5 台设备同时在线</li>\n              <li>全节点原生流媒体解锁</li>\n              <li>IPLC 专线游戏加速优化</li>\n              <li>7x24 优先工单支持</li>\n            </ul>\n          </div>\n          <a href=\"#\" class=\"plan-action\">选择旗舰版</a>\n        </div>\n\n        \n        <div class=\"plan-ticket\">\n          <div>\n            <div class=\"plan-name\">团队版</div>\n            <div class=\"plan-price\">¥85/月</div>\n            <div class=\"plan-annual\">按年付仅需 ¥850/年</div>\n            <ul class=\"plan-features\">\n              <li>每月 1000GB 极速流量</li>\n              <li>支持 20 台设备同时在线</li>\n              <li>VIP 专属高带宽节点</li>\n              <li>支持企业定制路由</li>\n              <li>专属客户经理服务</li>\n            </ul>\n          </div>\n          <a href=\"#\" class=\"plan-action\">选择团队版</a>\n        </div>\n      </div>\n    </section>\n\n    \n    <section id=\"faq\">\n      <div class=\"section-header\">\n        <h2>常见问题与解答</h2>\n        <p>关于连接配置、设备支持与流量结算的常见疑问</p>\n      </div>\n      <div class=\"faq-container\">\n        \n        <div class=\"chat-bubble q\">\n          <span class=\"bubble-label\">用户问</span>\n          <div class=\"bubble-content\">如何开始使用瞬间加密网络的服务？</div>\n        </div>\n        <div class=\"chat-bubble a\">\n          <span class=\"bubble-label\">系统答</span>\n          <div class=\"bubble-content\">您只需注册账号并选择适合的套餐方案，支付完成后即可在控制面板获取专属的订阅链接，将其导入主流的客户端软件即可一键连接。</div>\n        </div>\n\n        <div class=\"chat-bubble q\">\n          <span class=\"bubble-label\">用户问</span>\n          <div class=\"bubble-content\">不同套餐之间的节点池有什么具体区别？</div>\n        </div>\n        <div class=\"chat-bubble a\">\n          <span class=\"bubble-label\">系统答</span>\n          <div class=\"bubble-content\">基础版使用常规优化线路；旗舰版与团队版则接入了 IPLC 专线及高带宽 VIP 节点，提供更低的延迟以及完整的高清流媒体解锁能力。</div>\n        </div>\n\n        <div class=\"chat-bubble q\">\n          <span class=\"bubble-label\">用户问</span>\n          <div class=\"bubble-content\">流量额度是如何计算和重置的？</div>\n        </div>\n        <div class=\"chat-bubble a\">\n          <span class=\"bubble-label\">系统答</span>\n          <div class=\"bubble-content\">流量按自然月或购买生效日周期进行重置，双向流量（上传加下载）均会纳入统计。未用完的流量不结转至下一个周期。</div>\n        </div>\n\n      </div>\n    </section>\n  </main>\n\n  <footer>\n    <div class=\"footer-links\">\n      <a href=\"#specs\">架构特性</a>\n      <a href=\"#plans\">服务方案</a>\n      <a href=\"#faq\">常见问题</a>\n    </div>\n    <p>瞬间加密网络 版权所有</p>\n    <p>本站仅提供安全的网络加密传输方案，请遵守当地法律法规。</p>\n  </footer>\n\n</div>",
+          "hash": "e528644778a3099ddfb39286fbfbc0d28665388071ef17a5fed73c9c6997cb7e",
+          "seo": {
+            "title": "瞬间加密网络 - 传输状态实时监控与网络架构方案",
+            "keywords": "瞬间加密网络,网络加速,数据传输,加密通信,连接方案",
+            "description": "瞬间加密网络提供严谨的数据传输通道与多层加密架构方案。查看实时链路状态、套餐配置与常见配置说明。"
+          },
+          "provider": "grok",
+          "model": "gemini-3.7-flash",
+          "design": {
+            "no": "2339",
+            "hero": "4 仪表盘式数据块拼贴",
+            "palette": "10 黑白灰单色配一处强调色",
+            "nav": "6 无导航，用区块内的跳转链接",
+            "card": "6 虚线框票据风格",
+            "plans_view": "5 两栏对照配推荐标记",
+            "faq_view": "5 对话气泡式问答",
+            "tone": "6 清单式务实口吻",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "uuuol.cn",
+    "host": "p-60cbf64474.uuuol.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "26de78f4c8a354756eae00771ea13bed6bd2bd0775d697de432d036a40109e68",
+    "sitemap.xml": "fc6ae829a4db001d336a59575487dc0381851cfa540d488463986c856d7c52ce",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "8b358311d4abfa427f721166698d529e85180d7f29f1552d39995886d6d4611a",
+    "robots.txt": "a7223267241cd3082caf7a474f726dc218eebe7494771f5a8010f1a135b9c484",
+    "cf5a1dfa848239eaea6364eb2456cdce.txt": "2241822874d7a20b8afd5001c5ae3cdef034606aba89204bd8052ef552afb24a"
+  },
+  "revision": "d8b64f53cd36f7817170db8383421c424195e7c4a771379525c951af8e7f0975"
+}
